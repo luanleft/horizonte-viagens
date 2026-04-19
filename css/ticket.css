@@ -1,0 +1,126 @@
+/* ==========================================================================
+   MÓDULO DE TICKETS COM VÍDEO (ticket.css)
+   ========================================================================== */
+
+.page-tickets {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Container do Vídeo */
+.video-bg-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    overflow: hidden;
+}
+
+.video-bg {
+    min-width: 100%;
+    min-height: 100%;
+    width: auto;
+    height: auto;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    object-fit: cover;
+}
+
+/* Camada para escurecer levemente o vídeo e facilitar a leitura */
+.video-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(12, 45, 72, 0.4); /* Cor --color-surface com transparência */
+}
+
+.page-tickets main {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    padding: 140px 0 80px 0;
+}
+
+/* Textos da Hero em Branco para contrastar com o vídeo */
+.ticket-hero h1 {
+    font-family: var(--font-title);
+    font-size: clamp(2.5rem, 6vw, 3.5rem);
+    color: white;
+    text-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.ticket-hero p {
+    color: rgba(255, 255, 255, 0.9);
+    font-size: 1.1rem;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+/* Card de Busca com efeito de Vidro */
+.search-card {
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    padding: 50px;
+    border-radius: 30px;
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.search-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 25px;
+    margin-bottom: 35px;
+}
+
+/* Estilo dos Inputs dentro do Card */
+.booking-form .form-group label {
+    font-weight: 700;
+    color: var(--color-surface);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.8rem;
+    margin-bottom: 8px;
+    text-transform: uppercase;
+}
+
+.booking-form .form-group label i {
+    color: var(--color-primary);
+}
+
+.booking-form input, .booking-form select {
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    background: white;
+    width: 100%;
+}
+
+.booking-form .btn-main {
+    display: block;
+    margin: 0 auto;
+    min-width: 300px;
+}
+
+/* Ajuste do Footer para o modo vídeo */
+#footer {
+    background: rgba(12, 45, 72, 0.9);
+    backdrop-filter: blur(5px);
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    .search-card { padding: 30px 20px; }
+    .booking-form .btn-main { width: 100%; }
+}

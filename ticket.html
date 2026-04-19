@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Passagens | Horizonte Viagens</title>
+    
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="/css/ticket.css">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="images/favicon-bussola.png">
+    <script src="https://cdn.jsdelivr.net/npm/lucide@0.263.0/dist/umd/lucide.min.js"></script>
+</head>
+<body class="page-tickets">
+
+    <div class="video-bg-container">
+        <video autoplay loop muted playsinline class="video-bg">
+            <source src="assets/video/background-aviao.mp4" type="video/mp4">
+        </video>
+        <div class="video-overlay"></div>
+    </div>
+
+    <nav id="navbar" class="scrolled">
+        <div class="container">
+            <a href="index.html" class="brand">
+                <i data-lucide="compass"></i>
+                <span>Horizonte</span>
+            </a>
+            <div class="nav-menu">
+                <a href="index.html">Início</a>
+                <a href="index.html#destinos">Destinos</a>
+                <a href="#" class="nav-cta">Passagens</a>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <div class="container">
+            <header class="ticket-hero">
+                <h1>Encontre seu Voo</h1>
+                <p>As melhores tarifas saindo do Rio de Janeiro para o mundo.</p>
+            </header>
+
+            <div class="search-card">
+                <form class="booking-form" id="flight-form">
+                    <div class="search-grid">
+                        <div class="form-group">
+                            <label><i data-lucide="map-pin"></i> Origem</label>
+                            <input type="text" id="origin" placeholder="Ex: Rio de Janeiro" value="Rio de Janeiro" required>
+                        </div>
+                        <div class="form-group">
+                            <label><i data-lucide="plane-landing"></i> Destino</label>
+                            <input type="text" id="destination" placeholder="Para onde você vai?" required>
+                        </div>
+                        <div class="form-group">
+                            <label><i data-lucide="calendar"></i> Data de Ida</label>
+                            <input type="date" id="departure-date" required>
+                        </div>
+                        <div class="form-group">
+                            <label><i data-lucide="users"></i> Passageiros</label>
+                            <select id="passengers">
+                                <option value="1">1 Adulto</option>
+                                <option value="2">2 Adultos</option>
+                                <option value="3">Família (3+)</option>
+                            </select>
+                        </div>
+                    </div>
+                    <button type="submit" class="btn-main" id="search-btn">Buscar Melhores Preços</button>
+                </form>
+            </div>
+
+            <div id="results-container" style="display: none; margin-top: 60px; padding-bottom: 40px;">
+                <h2 style="color: white; margin-bottom: 25px; font-family: var(--font-title);">Voos Disponíveis</h2>
+                <div id="flights-list">
+                    </div>
+            </div>
+        </div>
+    </main>
+
+    <footer id="footer">
+        <div class="container">
+            <p>© 2026 Horizonte Viagens. Todos os direitos reservados. São João de Meriti, RJ.</p>
+        </div>
+    </footer>
+
+    <script>lucide.createIcons();</script>
+    
+    <script src="/js/ticket.js"></script>
+</body>
+</html>

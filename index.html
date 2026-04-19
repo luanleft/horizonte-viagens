@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Horizonte Viagens | Explore o Mundo</title>
+    <link rel="icon" type="image/png" href="assets/images/favicon-bussola.png">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/lucide@0.263.0/dist/umd/lucide.min.js"></script>
+</head>
+<body>
+
+    <nav id="navbar">
+        <div class="container">
+            <a href="#" class="brand">
+                <i data-lucide="compass"></i>
+                <span>Horizonte</span>
+            </a>
+            <div class="nav-menu">
+                <a href="#destinos">Destinos</a>
+                <a href="#sobre">Sobre</a>
+                <a href="ticket.html" class="nav-cta">Passagens</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <video autoplay loop muted playsinline class="hero-video">
+            <source src="assets/video/aviao-fundo.mp4" type="video/mp4">
+        </video>
+        <div class="hero-overlay"></div>
+        <div class="hero-container">
+            <div class="hero-badge" data-aos="fade-down">
+                <span class="pulse-dot"></span>
+                <span>Viagens Inesquecíveis</span>
+            </div>
+            <h1 data-aos="fade-up" data-aos-delay="200">Descubra o Mundo<br>Com a Gente</h1>
+            <p data-aos="fade-up" data-aos-delay="400">Roteiros exclusivos e experiências autênticas nos destinos mais incríveis do planeta.</p>
+            <div class="hero-actions" data-aos="fade-up" data-aos-delay="600">
+                <a href="#destinos" class="btn-main">Explorar Destinos</a>
+                <a href="#sobre" class="btn-outline">Saiba Mais</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="destinos" class="section-padding">
+            <div class="container">
+                <header class="section-intro" data-aos="fade-up">
+                    <span class="upper-title">Destinos Populares</span>
+                    <h2>Para Onde Vamos?</h2>
+                </header>
+
+                <div class="destinations-grid">
+                    <article class="travel-card" data-aos="fade-up" data-aos-delay="100">
+                        <div class="card-image"><img src="assets/images/maldivas.jpg" alt="Maldivas"></div>
+                        <div class="card-content">
+                            <div class="card-info"><h3>Maldivas</h3><span class="status-tag">Popular</span></div>
+                            <p>Águas cristalinas e bangalôs sobre o mar.</p>
+                            <div class="card-price-row"><strong>R$ 18.900</strong><span>7 noites</span></div>
+                        </div>
+                    </article>
+
+                    <article class="travel-card" data-aos="fade-up" data-aos-delay="200">
+                        <div class="card-image"><img src="assets/images/paris.jpg" alt="Paris"></div>
+                        <div class="card-content">
+                            <div class="card-info"><h3>Paris</h3><span class="status-tag">Romântico</span></div>
+                            <p>A cidade luz espera por você com encantos únicos.</p>
+                            <div class="card-price-row"><strong>R$ 12.500</strong><span>5 noites</span></div>
+                        </div>
+                    </article>
+
+                    <article class="travel-card" data-aos="fade-up" data-aos-delay="300">
+                        <div class="card-image"><img src="assets/images/italia.webp" alt="Itália"></div>
+                        <div class="card-content">
+                            <div class="card-info"><h3>Itália</h3><span class="status-tag">Cultura</span></div>
+                            <p>Gastronomia e história em cada esquina milenar.</p>
+                            <div class="card-price-row"><strong>R$ 14.200</strong><span>10 noites</span></div>
+                        </div>
+                    </article>
+
+                    <article class="travel-card" data-aos="fade-up" data-aos-delay="100">
+                        <div class="card-image"><img src="assets/images/japao.jpg" alt="Tokyo"></div>
+                        <div class="card-content">
+                            <div class="card-info"><h3>Tokyo</h3><span class="status-tag">Exótico</span></div>
+                            <p>O equilíbrio perfeito entre tradição e futuro.</p>
+                            <div class="card-price-row"><strong>R$ 21.000</strong><span>12 noites</span></div>
+                        </div>
+                    </article>
+
+                    <article class="travel-card" data-aos="fade-up" data-aos-delay="200">
+                        <div class="card-image"><img src="assets/images/atenas.webp" alt="Atenas"></div>
+                        <div class="card-content">
+                            <div class="card-info"><h3>Atenas</h3><span class="status-tag">Histórico</span></div>
+                            <p>Explore o berço da civilização ocidental.</p>
+                            <div class="card-price-row"><strong>R$ 15.800</strong><span>8 noites</span></div>
+                        </div>
+                    </article>
+
+                    <article class="travel-card" data-aos="fade-up" data-aos-delay="300">
+                        <div class="card-image"><img src="assets/images/times_square.avif" alt="Nova York"></div>
+                        <div class="card-content">
+                            <div class="card-info"><h3>Times Square</h3><span class="status-tag">Urbano</span></div>
+                            <p>A energia contagiante da cidade que nunca dorme.</p>
+                            <div class="card-price-row"><strong>R$ 13.900</strong><span>6 noites</span></div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="sobre" class="section-padding about-section">
+            <div class="container about-grid">
+                <div class="about-text" data-aos="fade-right">
+                    <span class="upper-title">Nossa História</span>
+                    <h2>Especialistas em Criar Memórias</h2>
+                    <p>Planejamos experiências que transformam a sua visão de mundo.</p>
+                    <ul class="about-list">
+                        <li><i data-lucide="check-circle"></i> Roteiros 100% Personalizados</li>
+                        <li><i data-lucide="check-circle"></i> Suporte Especializado 24h</li>
+                        <li><i data-lucide="check-circle"></i> Melhores Tarifas do Mercado</li>
+                    </ul>
+                </div>
+                <div class="about-image" data-aos="fade-left">
+                    <div class="map-container">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d117763.6749007623!2d-43.43542565664061!3d-22.723961199999997!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9964177579930f%3A0x6331a96574f26b54!2zU8OjbyBKb8OjbyBkZSBNZXJpdGksIFJK!5e0!3m2!1spt-BR!2sbr!4v1713212345678!5m2!1spt-BR!2sbr" width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contato" class="section-padding">
+            <div class="container contact-grid">
+                <div class="contact-info" data-aos="fade-right">
+                    <span class="upper-title">Fale Conosco</span>
+                    <h2>Pronto para sua próxima aventura?</h2>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i data-lucide="phone"></i>
+                            <div><h4>WhatsApp</h4><p>(21) 99999-9999</p></div>
+                        </div>
+                        <div class="contact-item">
+                            <i data-lucide="mail"></i>
+                            <div><h4>E-mail</h4><p>luanmagalhaes02@hotmail.com</p></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form-container" data-aos="fade-left">
+                    <form class="contact-form">
+                        <div class="form-group"><label>Nome</label><input type="text" placeholder="Seu nome" required></div>
+                        <div class="form-group"><label>E-mail</label><input type="email" placeholder="Seu e-mail" required></div>
+                        <div class="form-group"><label>Mensagem</label><textarea rows="4" placeholder="Como podemos ajudar?"></textarea></div>
+                        <button type="submit" class="btn-main w-100">Enviar Mensagem</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <a href="https://wa.me/" class="whatsapp-float" target="_blank">
+        <i data-lucide="message-circle"></i>
+        <span>Nosso WhatsApp</span>
+    </a>
+
+    <footer id="footer">
+        <div class="container">
+            <p>© 2026 Horizonte Viagens. Todos os direitos reservados. São João de Meriti, RJ.</p>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="/js/main.js"></script>
+</body>
+</html>
